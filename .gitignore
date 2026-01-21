@@ -1,0 +1,43 @@
+# IE Psicologias Theme - Git Ignore
+
+# WordPress core (não versionamos o core)
+# Apenas o tema é versionado
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDEs e editores
+.vscode/
+.idea/
+*.sublime-*
+
+# Arquivos temporários e de desenvolvimento
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Scripts de setup/debug (não devem ir para produção)
+setup-fonts.php
+add-ecosystem-section.php
+add-about-section.php
+debug-elementor.php
+set-elementor-colors.php
+test-fonts.html
+
+# Node modules (se usar build tools)
+node_modules/
+package-lock.json
+
+# Arquivos de cache
+*.cache
+
+# Arquivos de configuração local
+.env
+.env.local
+wp-config-local.php
+
+# Uploads e mídia (muito pesados para Git)
+# As fontes TTF são necessárias, então NÃO ignoramos /fonts/*.ttf

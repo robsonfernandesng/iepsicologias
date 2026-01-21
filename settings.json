@@ -1,0 +1,61 @@
+{
+    "colors": {
+        "primary": "#745e59",
+        "gold": "#b79677",
+        "beige": "#c2b19d",
+        "lightBeige": "#d3c3b2",
+        "background": "#f6f3ee",
+        "medium": "#94857B",
+        "white": "#FFFFFF"
+    },
+    "typography": {
+        "headingFont": "EB Garamond",
+        "bodyFont": "Nunito Sans",
+        "baseFontSize": "16px"
+    },
+    "images": {
+        "logo": "http:\/\/127.0.0.1\/wp-content\/uploads\/ie-customizer\/logo_1768860549.png",
+        "favicon": "",
+        "hero": "http:\/\/127.0.0.1\/wp-content\/uploads\/ie-customizer\/hero_1768858453.png",
+        "heroBg": "http:\/\/127.0.0.1\/wp-content\/uploads\/ie-customizer\/heroBg_1768920397.jpg",
+        "founder": "http:\/\/127.0.0.1\/wp-content\/uploads\/ie-customizer\/founder_1768858554.png",
+        "office": ""
+    },
+    "menu": [
+        {
+            "label": "Proposta",
+            "url": "#proposta"
+        },
+        {
+            "label": "Serviços",
+            "url": "#frentes"
+        },
+        {
+            "label": "Método",
+            "url": "#metodo"
+        },
+        {
+            "label": "Sobre",
+            "url": "#sobre"
+        },
+        {
+            "label": "Contato",
+            "url": "#contato"
+        }
+    ],
+    "hero": {
+        "label": "o caminho para escolhas mais conscientes",
+        "title": "Imergir para Emergir",
+        "subtitle": "",
+        "description": "Se você chegou até aqui, é porque quer entender o que é a ie e por onde começar.",
+        "buttonText": "Explorar",
+        "bgOpacity": "85"
+    },
+    "social": {
+        "instagram": "",
+        "linkedin": "",
+        "whatsapp": "",
+        "email": ""
+    },
+    "accessPassword": "ie2024"
+}
